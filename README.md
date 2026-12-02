@@ -1,3 +1,6 @@
+[![make.fun](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/dengjunqian2/btc-scalp-race/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/dengjunqian2/btc-scalp-race/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
 # btc-scalp-race — core-and-sleeve cbBTC scalper
 
 Entry for make.fun's "BTC scalp race on 1-minute bars" bounty
